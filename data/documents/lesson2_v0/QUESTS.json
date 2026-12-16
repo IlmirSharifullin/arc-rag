@@ -1,0 +1,16 @@
+[
+  {
+    "name": "The Right Tool",
+    "objective": "Destroy a Fireball, Destroy a Hornet, Destroy a Turret",
+    "reward": "Cheer Emote, 1x Stitcher II, 1x Extended Light Mag I",
+    "quest_organizer": "Tian Wen",
+    "maps": "Dam Battlegrounds, Spaceport, Buried City"
+  },
+  {
+    "name": "Hatch Repairs",
+    "objective": "Repair the leaking hydraulic pipes near a Raider Hatch, Search for a hatch key near the Raider hatch",
+    "reward": "1x Raider Hatch Key, 1x Binoculars",
+    "quest_organizer": "Shani",
+    "maps": "Dam Battlegrounds, Spaceport, Buried City"
+  }
+]

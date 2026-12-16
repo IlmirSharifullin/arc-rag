@@ -1,0 +1,11 @@
+ARC Summary
+
+As a Raider, your biggest common enemy is ARC. The deadly machines that rain from the sky and pillage the surface of the Rust Belt. Some ARCs are small and unassuming, roaming rollbots and feisty ticks, while others are multi-legged behemoths that tower over the earth. Each ARC has its own strengths, weaknesses, and attack style, and requires a different strategy to defeat.
+ARC can be armored or unarmored. Keep in mind that armored ARC can only be taken down with heavy ammunition.
+Most ARC units have 4 stages of aggression, denoted by the color of the beam of light emitted from their scanners:
+A White Beam means the ARC is patrolling on its normal path.
+A Blue Beam suggests the ARC has heard a mild disturbance and is curious.
+A Yellow Beam suggests the ARC has heard potential Raider activity, and will come to investigate.
+The Yellow Beam will gradually or immediately shift to a Red tone once the ARC has identified the threat.
+Each ARC enemy will play an indicative sound effect once it has 'locked onto' a Raider.
+Tip: ARC PowerCells drop from all ARC enemies when destroyed, they can be used to recharge your shields in a pinch. 

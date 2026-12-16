@@ -1,0 +1,14 @@
+Stash
+
+You can upgrade your stash size via the expand button at the top of the stash.
+Stash Level 	Gain Slots 	Stash Size 	Upgrade Cost
+Base 		64 	
+Upgrade 1 	+24 	88 	5,000 Coins
+Upgrade 2 	+24 	112 	10,000 Coins
+Upgrade 3 	+24 	136 	15,000 Coins
+Upgrade 4 	+24 	160 	25,000 Coins
+Upgrade 6 	+24 	184 	40,000 Coins
+Upgrade 7 	+24 	208 	60,000 Coins
+Upgrade 8 	+24 	232 	90,000 Coins
+Upgrade 9 	+24 	256 	130,000 Coins
+Upgrade 10 	+24 	280 	200,000 Coins 

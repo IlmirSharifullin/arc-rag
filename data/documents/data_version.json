@@ -1,0 +1,18 @@
+{
+ "arcraiders-data": {
+  "commit": "2a4abebb24",
+  "commit_date": "2026-08-18T19:38:05-07:00",
+  "fetched_at": "2026-12-15T20:34:54+00:00"
+ },
+ "fandom": {
+  "fetched_at": "2026-12-15T23:14:29+00:00",
+  "pages": 421
+ },
+ "metaforge": {
+  "fetched_at": "2026-12-15T20:36:21+00:00"
+ },
+ "arcraiders.com": {
+  "fetched_at": "2026-12-15T23:15:06+00:00",
+  "pages": 17
+ }
+}
